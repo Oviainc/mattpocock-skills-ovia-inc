@@ -1,3 +1,7 @@
+> **Ovia Inc fork** — We maintain this fork of [mattpocock/skills](https://github.com/mattpocock/skills), a set of skills for real engineers, shared straight from a working .agents directory. **Story:** practitioners publishing the actual skills their agents run on — not theory, not marketing — is the most useful kind of open source in this field right now. We study the set for patterns worth adopting into our own skills practice. Upstream credit: Matt Pocock. License: MIT (see LICENSE). The upstream project is documented below.
+
+---
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>
